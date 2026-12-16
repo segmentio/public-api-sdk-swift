@@ -31,8 +31,8 @@ class SmokeTests: XCTestCase {
                             "categories": ["Mobile"],
                             "description": "",
                             "logos": {
-                              "default": "https://cdn.filepicker.io/api/file/qWgSP5cpS7eeW2voq13u",
-                              "alt": "https://cdn.filepicker.io/api/file/qWgSP5cpS7eeW2voq13u"
+                              "default": "https://cdn-devcenter.segment.com/e4d9731f-3b60-472a-b9db-d52549595a18.svg",
+                              "alt": "https://cdn-devcenter.segment.com/e4d9731f-3b60-472a-b9db-d52549595a18.svg"
                             },
                             "options": [],
                             "partnerOwned": false,
@@ -88,8 +88,8 @@ class SmokeTests: XCTestCase {
                             "categories": ["Mobile"],
                             "description": "",
                             "logos": {
-                              "default": "https://cdn.filepicker.io/api/file/qWgSP5cpS7eeW2voq13u",
-                              "alt": "https://cdn.filepicker.io/api/file/qWgSP5cpS7eeW2voq13u"
+                              "default": "https://cdn-devcenter.segment.com/e4d9731f-3b60-472a-b9db-d52549595a18.svg",
+                              "alt": "https://cdn-devcenter.segment.com/e4d9731f-3b60-472a-b9db-d52549595a18.svg"
                             },
                             "options": [],
                             "partnerOwned": false,
@@ -146,8 +146,8 @@ class SmokeTests: XCTestCase {
                               "categories": ["Mobile"],
                               "description": "",
                               "logos": {
-                                "default": "https://cdn.filepicker.io/api/file/qWgSP5cpS7eeW2voq13u",
-                                "alt": "https://cdn.filepicker.io/api/file/qWgSP5cpS7eeW2voq13u"
+                                "default": "https://cdn-devcenter.segment.com/e4d9731f-3b60-472a-b9db-d52549595a18.svg",
+                                "alt": "https://cdn-devcenter.segment.com/e4d9731f-3b60-472a-b9db-d52549595a18.svg"
                               },
                               "options": [],
                               "partnerOwned": false,
@@ -171,9 +171,9 @@ class SmokeTests: XCTestCase {
                               "categories": ["Website"],
                               "description": "This is our most flexible and powerful tracking system, using analytics.js.  Track and analyze information about your visitors and customers, and every action that they take, in any of our 140 integrations, business intelligence tools, or directly with SQL tools.",
                               "logos": {
-                                "default": "https://cdn.filepicker.io/api/file/aRgo4XJQZausZxD4gZQq",
-                                "alt": "https://cdn.filepicker.io/api/file/aRgo4XJQZausZxD4gZQq",
-                                "mark": "https://cdn.filepicker.io/api/file/kBpmEoSSaakidAvoFmzd"
+                                "default": "https://cdn-devcenter.segment.com/fd6d86af-f3de-4bd7-9aa9-8ac6c1d7ba1e.svg",
+                                "alt": "https://cdn-devcenter.segment.com/fd6d86af-f3de-4bd7-9aa9-8ac6c1d7ba1e.svg",
+                                "mark": "https://cdn-devcenter.segment.com/fd6d86af-f3de-4bd7-9aa9-8ac6c1d7ba1e.svg"
                               },
                               "options": [],
                               "partnerOwned": false,
@@ -231,9 +231,9 @@ class SmokeTests: XCTestCase {
                             "categories": ["Website"],
                             "description": "This is our most flexible and powerful tracking system, using analytics.js.  Track and analyze information about your visitors and customers, and every action that they take, in any of our 140 integrations, business intelligence tools, or directly with SQL tools.",
                             "logos": {
-                              "default": "https://cdn.filepicker.io/api/file/aRgo4XJQZausZxD4gZQq",
-                              "alt": "https://cdn.filepicker.io/api/file/aRgo4XJQZausZxD4gZQq",
-                              "mark": "https://cdn.filepicker.io/api/file/kBpmEoSSaakidAvoFmzd"
+                              "default": "https://cdn-devcenter.segment.com/fd6d86af-f3de-4bd7-9aa9-8ac6c1d7ba1e.svg",
+                              "alt": "https://cdn-devcenter.segment.com/fd6d86af-f3de-4bd7-9aa9-8ac6c1d7ba1e.svg",
+                              "mark": "https://cdn-devcenter.segment.com/fd6d86af-f3de-4bd7-9aa9-8ac6c1d7ba1e.svg"
                             },
                             "options": [],
                             "partnerOwned": false,
